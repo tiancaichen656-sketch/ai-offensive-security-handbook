@@ -1,0 +1,3 @@
+# Redirecting...
+
+Redirecting to... [../pentesting-web/burp-mcp.html](../pentesting-web/burp-mcp.html).
